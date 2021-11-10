@@ -15,5 +15,10 @@ In additional to standard  features of the calculator here are some more advanta
 
 * Convert currency
 
-### Example
+Calculator comes with various functions, depending of the needs of the user.
+
+
+
+
+
 
