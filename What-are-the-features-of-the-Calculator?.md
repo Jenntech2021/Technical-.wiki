@@ -1,7 +1,19 @@
 
 ### Summary
-In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.
+Here you will find the different features provided by the Calculator.
 ### Detailed Overview
+![This is calculator](https://github.com/Jenntech2021/Technical-/blob/main/Calculator.jpg)
+You can use the calculator to:
+* Sum up numbers
+* Divide numbers
+* Multiply numbers...
+In additional to standard  features of the calculator here are some more advantages used...
+
+* Scientific ... like square root to a number etc...
+* Graphing.. x,y coordinates 
+* Date Calculation ... checking to see the number of days or weeks from one date to the next.
+
+* Convert currency
 
 ### Example
-In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
+
