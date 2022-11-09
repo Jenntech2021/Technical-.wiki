@@ -6,10 +6,11 @@
 
 
 ### Summary
-Here you will find the different features that are found on Calculator App on your mobile device.
+Here is how  you will find the different features that are found on Calculator App on your mobile device.
 ###  Overview
-# On your Mobile Device Home screen locate Calculator App
-# Click on App and I calculator screen will appear 
+On your Mobile Device Home screen locate Calculator App
+Click on App and I calculator screen will appear 
+
 
 
 You can use the calculator to:
