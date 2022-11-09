@@ -6,9 +6,9 @@
 
 
 ### Summary
-Here you will find the different features provided by the Calculator.
+Here you will find the different features that are found on Calculator App on your mobile device.
 ### Detailed Overview
-![This is calculator](https://github.com/Jenntech2021/Technical-/blob/main/Calculator.jpg)
+
 
 You can use the calculator to:
 * Sum up numbers
