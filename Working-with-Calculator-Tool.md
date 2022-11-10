@@ -27,6 +27,7 @@ The calculator comes with various functions, depending on the needs of the user.
 
 ### Result
 The calculation will appear in the window 
+https://github.com/Jenntech2021/Technical-/blob/main/cal%20image.jpg
 
 
 
