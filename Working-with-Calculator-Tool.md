@@ -1,6 +1,6 @@
 # Table of Contents
-1. [My topic Title](#Title-of-my-document)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [Calculator Operations on Mobile Phone ](#Title-of-my-document)
+2. [How to Operate Mobile calculator on mobile device ](#my-topic-subtitle)
 
 
 ### Summary
