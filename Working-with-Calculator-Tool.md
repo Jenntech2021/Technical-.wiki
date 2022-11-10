@@ -3,8 +3,6 @@
 2. [My topic subtitle](#my-topic-subtitle)
 
 
-
-
 ### Summary
 Here is how  you will find the different features that are found on Calculator App on your mobile device.
 ###  Overview
@@ -17,7 +15,7 @@ You can use the calculator to:
 * Sum up numbers
 * Divide numbers
 * Multiply numbers...
-In additional to standard  features of the calculator here are some more advantages used...
+In addition to the standard features of the calculator here are some more advantages used...
 
 * Scientific ... like square root to a number etc...
 * Graphing.. x,y coordinates 
@@ -25,7 +23,10 @@ In additional to standard  features of the calculator here are some more advanta
 
 * Convert currency
 
-Calculator comes with various functions, depending of the needs of the user.
+The calculator comes with various functions, depending on the needs of the user.
+
+### Result
+The calculation will appear in the window 
 
 
 
